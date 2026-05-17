@@ -1,0 +1,48 @@
+Jane Doe
+jane.doe@example.com  |  +1 (415) 555-0142  |  linkedin.com/in/janedoe  |  github.com/janedoe
+
+Summary
+Senior Software Engineer with 6+ years building distributed backend systems
+in Python and Go. Comfortable owning services end-to-end from design through
+on-call rotation. Recently led the migration of a monolith to microservices
+on AWS with Kubernetes.
+
+Experience
+
+Senior Software Engineer - Acme Corp
+Jan 2022 - Present
+• Led migration of monolithic Django app to 12 microservices, reducing
+  p99 latency by 38% and cutting infra cost by $220K/year.
+• Designed an event-driven pipeline on Kafka + Apache Spark processing
+  1.2B events/day with 99.99% delivery SLA.
+• Mentored 4 engineers; introduced code-review checklist that cut bug
+  escape rate by 40%.
+
+Software Engineer - DataWorks Inc
+March 2019 - December 2021
+• Built REST APIs in FastAPI serving 50K requests/sec, deployed on AWS EKS.
+• Implemented CI/CD with GitHub Actions, ArgoCD, and Terraform.
+• Migrated analytics workloads from MySQL to PostgreSQL and Snowflake.
+
+Software Engineer - Initech
+August 2017 - February 2019
+• Developed React + TypeScript frontend for an internal dashboard.
+• Wrote PostgreSQL stored procedures and Redis caching layer.
+
+Education
+
+M.S. in Computer Science - Stanford University, 2017
+B.S. in Computer Science - UC Berkeley, 2015
+
+Skills
+Python, Go, JavaScript, TypeScript, React, FastAPI, Django, PostgreSQL,
+MongoDB, Redis, Kafka, Apache Spark, Docker, Kubernetes, Terraform, AWS,
+GitHub Actions, ArgoCD, REST, GraphQL, gRPC, CI/CD, Microservices,
+Distributed Systems, System Design
+
+Projects
+• Open-source contributor to FastAPI and Apache Airflow.
+• Built a personal blog using Next.js + Vercel.
+
+Certifications
+• AWS Certified Solutions Architect — Associate (2022)
