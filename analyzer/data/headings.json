@@ -1,0 +1,99 @@
+{
+  "_meta": {
+    "description": "Canonical resume section heading dictionary. Maps canonical section key -> list of common heading variants. Matching is case-insensitive, strips trailing punctuation, ignores leading numbering."
+  },
+  "sections": {
+    "contact": [
+      "contact",
+      "contact information",
+      "personal information",
+      "personal details"
+    ],
+    "summary": [
+      "summary",
+      "professional summary",
+      "career summary",
+      "executive summary",
+      "profile",
+      "professional profile",
+      "objective",
+      "career objective",
+      "about",
+      "about me"
+    ],
+    "experience": [
+      "experience",
+      "work experience",
+      "professional experience",
+      "employment",
+      "employment history",
+      "career history",
+      "work history",
+      "relevant experience",
+      "industry experience"
+    ],
+    "education": [
+      "education",
+      "academic background",
+      "academic qualifications",
+      "qualifications",
+      "educational background"
+    ],
+    "skills": [
+      "skills",
+      "technical skills",
+      "core competencies",
+      "competencies",
+      "skill set",
+      "key skills",
+      "expertise",
+      "areas of expertise",
+      "technologies",
+      "technical proficiencies"
+    ],
+    "projects": [
+      "projects",
+      "personal projects",
+      "key projects",
+      "selected projects",
+      "side projects",
+      "academic projects"
+    ],
+    "certifications": [
+      "certifications",
+      "certificates",
+      "licenses",
+      "licences",
+      "professional certifications",
+      "credentials"
+    ],
+    "publications": [
+      "publications",
+      "papers",
+      "research",
+      "research publications"
+    ],
+    "awards": [
+      "awards",
+      "honors",
+      "honours",
+      "achievements",
+      "recognition",
+      "accomplishments"
+    ],
+    "languages": [
+      "languages",
+      "spoken languages"
+    ],
+    "volunteer": [
+      "volunteer",
+      "volunteer experience",
+      "volunteering",
+      "community service"
+    ],
+    "interests": [
+      "interests",
+      "hobbies"
+    ]
+  }
+}
