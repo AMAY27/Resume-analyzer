@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Data / scratch
+*.log
+scratch/
+
+# User-supplied inputs (resumes + JDs) — never commit personal data.
+# Track the folder + its README, ignore everything else inside.
+inputs/*
+!inputs/.gitkeep
+!inputs/README.md
