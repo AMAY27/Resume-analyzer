@@ -77,4 +77,6 @@ echo "==> Resume: $RESUME"
 echo "==> JD:     $JD"
 echo
 
-python -m cli.ats --resume "$RESUME" --jd "$JD" "${EXTRA_ARGS[@]}"
+# Safe array expansion under `set -u` (macOS bash 3.2 doesn't allow plain
+# ${arr[@]} when the array is empty).
+python -m cli.ats --resume "$RESUME" --jd "$JD" ${EXTRA_ARGS[@]+"${EXTRA_ARGS[@]}"}
