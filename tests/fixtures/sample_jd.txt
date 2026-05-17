@@ -1,0 +1,21 @@
+Senior Backend Engineer
+
+About the role:
+We are looking for a Senior Backend Engineer to join our Platform team and
+help scale our event-driven data pipeline serving millions of users.
+
+Requirements:
+- 5+ years of experience building production backend services
+- Strong proficiency in Python and at least one of Go or Rust
+- Experience with PostgreSQL, Redis, and Kafka
+- Hands-on with AWS (EC2, S3, Lambda) and Kubernetes
+- Experience designing REST APIs
+- Bachelor's degree in Computer Science or equivalent practical experience
+- Must be authorized to work in the United States (we do not sponsor visas)
+
+Preferred:
+- Experience with Apache Spark or similar large-scale data processing
+- Familiarity with Terraform and GitHub Actions
+- Background in microservices and distributed systems
+- Experience mentoring junior engineers
+- Contributions to open-source projects
